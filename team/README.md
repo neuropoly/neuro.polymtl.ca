@@ -123,7 +123,7 @@ See [us on Github](https://github.com/orgs/neuropoly/people), or our more specif
   [<i class="fab fa-github"></i>](https://github.com/NolanBeaujault)
 * Juliette Champagne
 * Florianne Venne
-* Youssef Laatar
+* [Youssef Laatar](https://yolaatar.github.io)
   [<i class="fa fa-envelope"></i>](mailto:yousseflaatar@gmail.com)
   [<i class="fab fa-linkedin"></i>](https://www.linkedin.com/in/yolaatar/)
   [<i class="fab fa-github"></i>](https://github.com/yolaatar)
